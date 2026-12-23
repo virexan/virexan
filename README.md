@@ -1,6 +1,6 @@
 # 👋 Hey, I'm Deblina Mahata
 
-🎓 Second-Year CSE Student at KIIT University
+🎓 Third-Year CSE Student at KIIT University
 
 💻 Passionate about Software Engineering, AI/ML, and Building Real-World Projects
 
