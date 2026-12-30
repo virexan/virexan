@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,55:132a4a,100:2d1b4e&height=190&text=DEBLINA%20MAHATA&fontSize=50&fontColor=58a6ff&fontAlignY=42&desc=~%2Fvirexan%20%24%20code%20--research%20--build&descSize=17&descAlignY=70" alt="Deblina Mahata, terminal-style profile banner" />
+<img width="100%" src="./header.svg" alt="Deblina Mahata, computer science student and developer" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=1200&color=2EA043&center=true&vCenter=true&width=480&height=40&lines=Data+Science+Enthusiast;Python+Developer;AI%2FML+Explorer;Problem+Solver" alt="Data Science Enthusiast, Python Developer, AI/ML Explorer, Problem Solver" />
 
