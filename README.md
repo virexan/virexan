@@ -1,146 +1,201 @@
 
 <div align="center">
 
-# Hey, I'm Deblina Mahata 👋
+# 👋 Hey, I'm Deblina Mahata
 
-### CSE Student · Developer · Curious Problem Solver
+### `Computer Science Student` · `Developer` · `AI/ML Enthusiast`
 
-*I like understanding how things work, building things from scratch, and occasionally breaking them just to figure out why.*
+Building things, exploring ideas, and learning something new with every project.
 
-[![GitHub](https://img.shields.io/badge/GitHub-virexan-181717?style=flat-square&logo=github)](https://github.com/virexan)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/deblina-mahata-218361317/)
+<br/>
+
+<a href="https://github.com/virexan">
+  <img src="https://img.shields.io/badge/GitHub-virexan-181717?style=for-the-badge&logo=github" />
+</a>
+<a href="https://www.linkedin.com/in/deblina-mahata-218361317/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
 
 </div>
 
 ---
 
-## 🧩 A little about me
+## 🪴 A Little About Me
 
-I'm a Computer Science student at **KIIT University**, interested in the intersection of software engineering, data, and AI.
+I'm a CSE student at **KIIT University** with an interest in software development, data science, and artificial intelligence.
 
-I enjoy working on projects that challenge me to think beyond just writing code — whether that's building an application, exploring a dataset, or figuring out a better way to solve a problem.
+I like understanding how things work, experimenting with new technologies, and turning ideas into projects. Some days it's Python and datasets; other days it's frontend development or figuring out why a piece of code refuses to cooperate.
 
-Currently exploring **Data Science, Machine Learning, Python, and SQL**, while strengthening my foundations in software development and problem-solving.
-
-- 🔍 Curious about how data can solve real-world problems.
-- 🛠️ Learn best by building, experimenting, and debugging.
-- 🤖 Exploring practical applications of AI and prompt engineering.
-- 📚 Always learning something new and trying to make the next project better than the last.
+- 🔬 Currently involved in research and working on a research paper.
+- 🐍 Exploring Python, data analysis, and machine learning.
+- 🗄️ Building my SQL and database management skills.
+- 🤖 Interested in AI, prompt engineering, and practical AI applications.
+- 🧩 Learning through projects, debugging, and experimentation.
 
 ---
 
-## ⚙️ My Tech Stack
+## 🛠️ Tech Stack
 
-Tools and technologies I've worked with or am currently exploring.
+*The languages, frameworks, and tools in my development journey.*
 
 ### 💻 Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,c,cpp,js" />
+</p>
 
 ### 📊 Data Science & Machine Learning
+
+<p>
+<img src="https://skillicons.dev/icons?i=python" />
+</p>
+
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white)
 
 ### 🌐 Web Development
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 
-### 🗄️ Databases & Developer Tools
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,flask" />
+</p>
+
+### 🗄️ Databases & Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode,githubactions" />
+</p>
 
 ---
 
-## 🚀 Things I've Built
+## 🚀 Featured Projects
 
-A few projects that represent what I've been learning and experimenting with.
+*A few things I've built, explored, and learned from.*
 
-### 💰 [Smart Expense Tracker](https://github.com/virexan/smart-expense-tracker)
-**Python · Flask · MySQL · SQLite · HTML · CSS**
+<table>
+<tr>
+<td width="50%">
 
-An expense management application built to make tracking money a little less chaotic.
+### 💰 Smart Expense Tracker
 
-- Expense and budget management.
-- Category-wise spending analytics and reports.
-- Search, filtering, and CSV export.
-- MySQL database with SQLite fallback.
+**Python · Flask · MySQL · SQLite**
 
-### 📊 [Telecom Customer Churn Prediction](https://github.com/virexan/telecom-customer-churn-prediction)
-**Python · Pandas · NumPy · Scikit-learn · Matplotlib · Seaborn**
+A personal expense management application with budgeting, spending analytics, search, filtering, and CSV export.
 
-An ML project exploring why telecom customers might leave a service.
+[Explore Repository →](https://github.com/virexan/smart-expense-tracker)
 
-- Explored and prepared customer data.
-- Performed EDA and feature engineering.
-- Compared Logistic Regression, Random Forest, and Gradient Boosting.
-- Evaluated models using cross-validation and ROC-AUC.
+</td>
+<td width="50%">
 
-### 🧠 [DPA-EfficientNet](https://github.com/virexan/DPA-EfficientNet-Model)
+### 📊 Telecom Customer Churn
+
+**Python · Pandas · Scikit-learn**
+
+An ML project involving exploratory analysis, feature engineering, model comparison, and churn prediction.
+
+[Explore Repository →](https://github.com/virexan/telecom-customer-churn-prediction)
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🧠 DPA-EfficientNet
+
 **Python · Deep Learning · EfficientNet**
 
-A research-oriented skin lesion image classification project exploring EfficientNet with a dual-pooling attention approach.
+A research-oriented project exploring attention-based deep learning for skin lesion image classification.
 
-### 📅 [DayGrid Student Tracker](https://github.com/virexan/daygrid-student-tracker)
-**React · JavaScript · Zustand · Tailwind CSS · Recharts**
+[Explore Repository →](https://github.com/virexan/DPA-EfficientNet-Model)
 
-A student productivity tracker focused on the gap between planned and actual work.
+</td>
+<td width="50%">
 
-- Tracks daily tasks and productivity.
-- Visualises weekly progress.
-- Encourages reflection and accountability.
+### 📅 DayGrid Student Tracker
 
-### 💜 [BTS Tribute Website](https://github.com/virexan/purple-horizon)
-**HTML · CSS · JavaScript**
+**React · JavaScript · Zustand · Recharts**
 
-A responsive fan website built with interactive elements, animations, and a little creative inspiration.
+A productivity tracker focused on daily planning, progress visualisation, and understanding the gap between planned and actual work.
 
----
+[Explore Repository →](https://github.com/virexan/daygrid-student-tracker)
 
-## 🌱 What I'm Exploring Right Now
+</td>
+</tr>
+</table>
 
-- Python for data analysis and automation.
-- SQL and relational database management.
-- Machine learning fundamentals and model evaluation.
-- Data structures and algorithms.
-- Prompt engineering and practical AI workflows.
-- Writing cleaner, more maintainable code.
+### 💜 A little something different
+
+[**BTS Tribute Website**](https://github.com/virexan/purple-horizon) — A responsive website built with HTML, CSS, and JavaScript, combining frontend development with creative design.
 
 ---
 
-## 📊 GitHub Activity
+## 🔬 Beyond Coding
+
+I'm also part of a Research Society, where I contribute to research paper development and technical work while serving on the management team.
+
+My responsibilities include interviewing and onboarding new members, coordinating team activities, and helping keep things organised.
+
+It's been a good way to explore research while developing communication, collaboration, and problem-solving skills.
+
+---
+
+## 📈 GitHub Activity
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=virexan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
+### Contribution Journey
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=virexan&layout=compact&theme=tokyonight&hide_border=true)
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=virexan&bg_color=0d1117&color=58a6ff&line=2ea043&point=ffffff&area=true&hide_border=true" />
+
+<br/>
+
+### GitHub Statistics
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=virexan&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=virexan&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+### Contribution Streak
+
+<img width="65%" src="https://streak-stats.demolab.com?user=virexan&theme=tokyonight&hide_border=true&background=0D1117" />
 
 </div>
+
+---
+
+## 🌱 Currently Exploring
+
+| Area | Focus |
+|:---|:---|
+| 🐍 Python | Data analysis, automation, and problem-solving |
+| 🗄️ SQL | Queries, joins, and relational databases |
+| 📊 Data Science | EDA, preprocessing, and model evaluation |
+| 🤖 AI | Machine learning and prompt engineering |
+| 💻 Computer Science | DSA, algorithms, and software fundamentals |
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm always open to connecting with people who enjoy building, learning, experimenting, and exchanging ideas.
+Got an interesting project, an idea worth exploring, or just want to talk tech? Feel free to connect.
 
-- **GitHub:** [@virexan](https://github.com/virexan)
-- **LinkedIn:** [Deblina Mahata](https://www.linkedin.com/in/deblina-mahata-218361317/)
+<p align="center">
+<a href="https://github.com/virexan">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
+</a>
+<a href="https://www.linkedin.com/in/deblina-mahata-218361317/">
+<img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+</p>
 
 <div align="center">
 
-*Still learning. Still building. Always curious.* ✨
+### ✨ Still learning. Still building. Always curious.
+
+*One commit, one experiment, one project at a time.*
 
 </div>
