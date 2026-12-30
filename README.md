@@ -147,7 +147,7 @@ research_society:
 
 ---
 
-## 🐍 `$ ./snake --eat contributions`
+
 
 <div align="center">
 <picture>
