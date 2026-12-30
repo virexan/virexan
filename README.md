@@ -1,54 +1,47 @@
-
 <div align="center">
 
-# 👋 Hey, I'm Deblina Mahata
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:2ea043&height=200&section=header&text=Deblina%20Mahata&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36" />
 
-### `Computer Science Student` · `Developer` · `AI/ML Enthusiast`
-
-Building things, exploring ideas, and learning something new with every project.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=2EA043&center=true&vCenter=true&width=600&lines=%3E+Computer+Science+Student+%40+KIIT;%3E+Developer+%7C+AI%2FML+Enthusiast;%3E+Researching%2C+building%2C+debugging...;%3E+One+commit+at+a+time+_" alt="Typing intro" />
 
 <br/>
 
-<a href="https://github.com/virexan">
-  <img src="https://img.shields.io/badge/GitHub-virexan-181717?style=for-the-badge&logo=github" />
-</a>
-<a href="https://www.linkedin.com/in/deblina-mahata-218361317/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-</a>
+<a href="https://github.com/virexan"><img src="https://img.shields.io/badge/GitHub-virexan-181717?style=for-the-badge&logo=github" /></a>
+<a href="https://www.linkedin.com/in/deblina-mahata-218361317/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" /></a>
+<img src="https://komarev.com/ghpvc/?username=virexan&style=for-the-badge&color=2ea043&label=VISITORS" />
 
 </div>
 
 ---
 
-## 🪴 A Little About Me
+## 🖥️ `$ whoami`
 
-I'm a CSE student at **KIIT University** with an interest in software development, data science, and artificial intelligence.
+```python
+class Deblina:
+    def __init__(self):
+        self.role      = "CSE Student @ KIIT University"
+        self.interests = ["Software Development", "Data Science", "AI"]
+        self.research  = "Working on a research paper"
+        self.learning  = ["Python", "Data Analysis", "ML", "SQL", "Prompt Engineering"]
+        self.method    = ["build", "break", "debug", "repeat"]
 
-I like understanding how things work, experimenting with new technologies, and turning ideas into projects. Some days it's Python and datasets; other days it's frontend development or figuring out why a piece of code refuses to cooperate.
+    def today(self):
+        return "Figuring out why the code refuses to cooperate 🐛"
+```
 
-- 🔬 Currently involved in research and working on a research paper.
-- 🐍 Exploring Python, data analysis, and machine learning.
-- 🗄️ Building my SQL and database management skills.
-- 🤖 Interested in AI, prompt engineering, and practical AI applications.
-- 🧩 Learning through projects, debugging, and experimentation.
+I like understanding how things work, experimenting with new technologies, and turning ideas into projects.
 
 ---
 
-## 🛠️ Tech Stack
+## ⚙️ `$ ls ./tech-stack`
 
-*The languages, frameworks, and tools in my development journey.*
+<div align="center">
 
-### 💻 Programming Languages
+**Languages · Web · Databases · Tools**
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,c,cpp,js" />
-</p>
+<img src="https://skillicons.dev/icons?i=python,c,cpp,js,html,css,react,tailwind,flask,mysql,sqlite,git,github,vscode,githubactions&perline=8" />
 
-### 📊 Data Science & Machine Learning
-
-<p>
-<img src="https://skillicons.dev/icons?i=python" />
-</p>
+**Data Science & ML**
 
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
@@ -56,110 +49,97 @@ I like understanding how things work, experimenting with new technologies, and t
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white)
 
-### 🌐 Web Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,flask" />
-</p>
-
-### 🗄️ Databases & Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode,githubactions" />
-</p>
+</div>
 
 ---
 
-## 🚀 Featured Projects
-
-*A few things I've built, explored, and learned from.*
+## 🚀 `$ cat ./projects`
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 💰 Smart Expense Tracker
+`Python` `Flask` `MySQL` `SQLite`
 
-**Python · Flask · MySQL · SQLite**
+Personal expense management with budgeting, spending analytics, search, filtering, and CSV export.
 
-A personal expense management application with budgeting, spending analytics, search, filtering, and CSV export.
-
-[Explore Repository →](https://github.com/virexan/smart-expense-tracker)
+[→ Explore Repository](https://github.com/virexan/smart-expense-tracker)
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 📊 Telecom Customer Churn
+`Python` `Pandas` `Scikit-learn`
 
-**Python · Pandas · Scikit-learn**
+Exploratory analysis, feature engineering, model comparison, and churn prediction.
 
-An ML project involving exploratory analysis, feature engineering, model comparison, and churn prediction.
-
-[Explore Repository →](https://github.com/virexan/telecom-customer-churn-prediction)
+[→ Explore Repository](https://github.com/virexan/telecom-customer-churn-prediction)
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🧠 DPA-EfficientNet
+`Python` `Deep Learning` `EfficientNet`
 
-**Python · Deep Learning · EfficientNet**
+Research-oriented project exploring attention-based deep learning for skin lesion image classification.
 
-A research-oriented project exploring attention-based deep learning for skin lesion image classification.
-
-[Explore Repository →](https://github.com/virexan/DPA-EfficientNet-Model)
+[→ Explore Repository](https://github.com/virexan/DPA-EfficientNet-Model)
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 📅 DayGrid Student Tracker
+`React` `JavaScript` `Zustand` `Recharts`
 
-**React · JavaScript · Zustand · Recharts**
+Daily planning, progress visualisation, and the gap between planned and actual work.
 
-A productivity tracker focused on daily planning, progress visualisation, and understanding the gap between planned and actual work.
-
-[Explore Repository →](https://github.com/virexan/daygrid-student-tracker)
+[→ Explore Repository](https://github.com/virexan/daygrid-student-tracker)
 
 </td>
 </tr>
 </table>
 
-### 💜 A little something different
-
-[**BTS Tribute Website**](https://github.com/virexan/purple-horizon) — A responsive website built with HTML, CSS, and JavaScript, combining frontend development with creative design.
+💜 **Side quest:** [BTS Tribute Website](https://github.com/virexan/purple-horizon), a responsive site built with HTML, CSS, and JavaScript.
 
 ---
 
-## 🔬 Beyond Coding
+## 🔬 `$ ./beyond-coding.sh`
 
-I'm also part of a Research Society, where I contribute to research paper development and technical work while serving on the management team.
-
-My responsibilities include interviewing and onboarding new members, coordinating team activities, and helping keep things organised.
-
-It's been a good way to explore research while developing communication, collaboration, and problem-solving skills.
+```yaml
+research_society:
+  work: [research paper development, technical work]
+  management_team:
+    - interviewing and onboarding new members
+    - coordinating team activities
+    - keeping things organised
+  skills_gained: [communication, collaboration, problem-solving]
+```
 
 ---
 
-## 📈 GitHub Activity
+## 🌱 `$ top --currently-exploring`
+
+| PROCESS | FOCUS | STATUS |
+|:---|:---|:---:|
+| `python` | Data analysis, automation, problem-solving | 🟢 running |
+| `sql` | Queries, joins, relational databases | 🟢 running |
+| `data-science` | EDA, preprocessing, model evaluation | 🟢 running |
+| `ai` | Machine learning, prompt engineering | 🟢 running |
+| `cs-core` | DSA, algorithms, software fundamentals | 🟢 running |
+
+---
+
+## 📈 `$ git log --stats`
 
 <div align="center">
 
-### Contribution Journey
-
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=virexan&bg_color=0d1117&color=58a6ff&line=2ea043&point=ffffff&area=true&hide_border=true" />
 
-<br/>
-
-### GitHub Statistics
-
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=virexan&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=virexan&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-### Contribution Streak
 
 <img width="65%" src="https://streak-stats.demolab.com?user=virexan&theme=tokyonight&hide_border=true&background=0D1117" />
 
@@ -167,35 +147,28 @@ It's been a good way to explore research while developing communication, collabo
 
 ---
 
-## 🌱 Currently Exploring
+## 🐍 `$ ./snake --eat contributions`
 
-| Area | Focus |
-|:---|:---|
-| 🐍 Python | Data analysis, automation, and problem-solving |
-| 🗄️ SQL | Queries, joins, and relational databases |
-| 📊 Data Science | EDA, preprocessing, and model evaluation |
-| 🤖 AI | Machine learning and prompt engineering |
-| 💻 Computer Science | DSA, algorithms, and software fundamentals |
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/virexan/virexan/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/virexan/virexan/output/github-snake.svg" />
+  <img width="100%" alt="Snake eating my contributions" src="https://raw.githubusercontent.com/virexan/virexan/output/github-snake.svg" />
+</picture>
+</div>
 
 ---
 
-## 🤝 Let's Connect
+<div align="center">
+
+## 🤝 `$ ping deblina`
 
 Got an interesting project, an idea worth exploring, or just want to talk tech? Feel free to connect.
 
-<p align="center">
-<a href="https://github.com/virexan">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
-</a>
-<a href="https://www.linkedin.com/in/deblina-mahata-218361317/">
-<img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-</a>
-</p>
+<a href="https://www.linkedin.com/in/deblina-mahata-218361317/"><img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge" /></a>
 
-<div align="center">
+**Still learning. Still building. Always curious.**
 
-### ✨ Still learning. Still building. Always curious.
-
-*One commit, one experiment, one project at a time.*
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2ea043,50:1f6feb,100:0d1117&height=120&section=footer" />
 
 </div>
