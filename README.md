@@ -23,9 +23,6 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=virexan&style=flat-square&color=1f6feb&label=profile+views" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/virexan?style=flat-square&color=8957e5&label=followers" alt="GitHub followers" />
-<img src="https://img.shields.io/github/stars/virexan?style=flat-square&color=238636&label=total+stars" alt="Total GitHub stars" />
 
 </div>
 
